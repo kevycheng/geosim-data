@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "OFFICIAL",
-  "updatedAt": 1795197688419,
+  "updatedAt": 1795802512861,
   "folders": [
     {
       "id": "folder_gold_pots",
@@ -226,23 +226,23 @@
     },
     {
       "id": "folder_weekly_featured",
-      "name": "0.[每周精選] 主題:咖啡店",
+      "name": "0.[每周精選] 主題:皮卡丘/寶可夢",
       "source": "OFFICIAL",
-      "updatedAt": 1795197688419
+      "updatedAt": 1795802512861
     },
     {
       "id": "folder_weekly_featured_mushroom",
-      "name": "[菇] 主題: 咖啡店",
+      "name": "[菇] 主題: 皮卡丘/寶可夢",
       "parentId": "folder_weekly_featured",
       "source": "OFFICIAL",
-      "updatedAt": 1795197688419
+      "updatedAt": 1795802512861
     },
     {
       "id": "folder_weekly_featured_flower",
-      "name": "[花] 主題: 咖啡店",
+      "name": "[花] 主題: 皮卡丘/寶可夢",
       "parentId": "folder_weekly_featured",
       "source": "OFFICIAL",
-      "updatedAt": 1795197688419
+      "updatedAt": 1795802512861
     }
   ],
   "bookmarks": [
@@ -1787,204 +1787,204 @@
       "updatedAt": 1794660962395
     },
     {
-      "id": "pc_cf1e2f78e95f41068e390a392e5a5ee3",
+      "id": "pc_ca4c7bc8101d43a59210ce77b538391e",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "落合公園休憩亭",
-      "lat": 35.269696,
-      "lng": 136.987677,
+      "name": "交流之路",
+      "lat": 37.290026,
+      "lng": 140.356881,
       "source": "OFFICIAL",
-      "officialId": "pc_cf1e2f78e95f41068e390a392e5a5ee3",
-      "updatedAt": 1795197688419
+      "officialId": "pc_ca4c7bc8101d43a59210ce77b538391e",
+      "updatedAt": 1795802512861
     },
     {
-      "id": "pc_ada75fcd6da9439a8a2ed93f2898e076",
+      "id": "pc_36b104f5395043718b7d9742cbf50b3b",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "帕潘羅特霍恩峰",
-      "lat": 46.742549,
-      "lng": 9.597328,
+      "name": "阿弥陀寺としだれ桜",
+      "lat": 35.459226,
+      "lng": 136.143421,
       "source": "OFFICIAL",
-      "officialId": "pc_ada75fcd6da9439a8a2ed93f2898e076",
-      "updatedAt": 1795197688419
+      "officialId": "pc_36b104f5395043718b7d9742cbf50b3b",
+      "updatedAt": 1795802512861
     },
     {
-      "id": "pc_619bd157ab804319910922f7699d0d1d",
+      "id": "pc_eff35b5ca8714010a5ea0b88e48dfcad",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "姆明",
-      "lat": 37.656986,
-      "lng": 126.668483,
+      "name": "楓道皮卡丘標誌",
+      "lat": 40.789701,
+      "lng": -82.747651,
       "source": "OFFICIAL",
-      "officialId": "pc_619bd157ab804319910922f7699d0d1d",
-      "updatedAt": 1795197688419
+      "officialId": "pc_eff35b5ca8714010a5ea0b88e48dfcad",
+      "updatedAt": 1795802512861
     },
     {
-      "id": "pc_3340d3bd46be4308bde96c02ec7e0c07",
+      "id": "pc_ac796f7c49804c38a2635ffafc9f7ba7",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "團聚咖啡屋",
-      "lat": 39.88874,
-      "lng": -104.780001,
+      "name": "伊布進化群",
+      "lat": 18.947402,
+      "lng": -103.90361,
       "source": "OFFICIAL",
-      "officialId": "pc_3340d3bd46be4308bde96c02ec7e0c07",
-      "updatedAt": 1795197688419
+      "officialId": "pc_ac796f7c49804c38a2635ffafc9f7ba7",
+      "updatedAt": 1795802512861
     },
     {
-      "id": "pc_15cf2924210d47608dc7f3fa2d888d1e",
+      "id": "pc_bb095b378565494f8f47dbc4bc7f2cc7",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "喫茶店リゲル",
-      "lat": 34.927033,
-      "lng": 135.716752,
+      "name": "皮卡丘",
+      "lat": 20.620212,
+      "lng": -100.44035,
       "source": "OFFICIAL",
-      "officialId": "pc_15cf2924210d47608dc7f3fa2d888d1e",
-      "updatedAt": 1795197688419
+      "officialId": "pc_bb095b378565494f8f47dbc4bc7f2cc7",
+      "updatedAt": 1795802512861
     },
     {
-      "id": "pc_cdd876331de44011a0a833339ac3e643",
+      "id": "pc_b3c7f1d87d9c455e95b82e648a3ad464",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "植物園咖啡館",
-      "lat": 48.162725,
-      "lng": 11.50033,
+      "name": "寶可夢八位元",
+      "lat": -16.628114,
+      "lng": -68.055737,
       "source": "OFFICIAL",
-      "officialId": "pc_cdd876331de44011a0a833339ac3e643",
-      "updatedAt": 1795197688419
+      "officialId": "pc_b3c7f1d87d9c455e95b82e648a3ad464",
+      "updatedAt": 1795802512861
     },
     {
-      "id": "pc_e265447e10be4abd9da8d2c97e9761d4",
+      "id": "pc_f3c3d9da88cf4c87820bea490809a46c",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "貓咖啡壁畫",
-      "lat": 33.133703,
-      "lng": -117.229409,
+      "name": "小水獺與百變怪之寶可夢井蓋",
+      "lat": 34.268954,
+      "lng": 136.548884,
       "source": "OFFICIAL",
-      "officialId": "pc_e265447e10be4abd9da8d2c97e9761d4",
-      "updatedAt": 1795197688419
+      "officialId": "pc_f3c3d9da88cf4c87820bea490809a46c",
+      "updatedAt": 1795802512861
     },
     {
-      "id": "pc_b70275a9717f4d8991b3458ad0504892",
+      "id": "pc_b6eb70a4090349078e4a2a4b8b501e2c",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "義式壁畫",
-      "lat": 39.159196,
-      "lng": -77.277885,
+      "name": "寶可夢嬉遊壁畫",
+      "lat": 44.081981,
+      "lng": -121.30362,
       "source": "OFFICIAL",
-      "officialId": "pc_b70275a9717f4d8991b3458ad0504892",
-      "updatedAt": 1795197688419
+      "officialId": "pc_b6eb70a4090349078e4a2a4b8b501e2c",
+      "updatedAt": 1795802512861
     },
     {
-      "id": "pc_368f5c3601044601942a8b0c265db211",
+      "id": "pc_a008b007381046dda2dabc6c190a73a9",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "人道協會彩繪電箱",
-      "lat": 37.419139,
-      "lng": -121.890496,
+      "name": "熱帶龍",
+      "lat": 33.957179,
+      "lng": 130.961631,
       "source": "OFFICIAL",
-      "officialId": "pc_368f5c3601044601942a8b0c265db211",
-      "updatedAt": 1795197688419
+      "officialId": "pc_a008b007381046dda2dabc6c190a73a9",
+      "updatedAt": 1795802512861
     },
     {
-      "id": "pc_7ccccca39c764361acdcbe24706f71be",
+      "id": "pc_5f7566c7fef74d92a8dfb139d5378d8c",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "窗邊懶貓",
-      "lat": 11.461058,
-      "lng": 106.629226,
+      "name": "阿羅拉六尾井蓋",
+      "lat": 43.87503,
+      "lng": 142.47175,
       "source": "OFFICIAL",
-      "officialId": "pc_7ccccca39c764361acdcbe24706f71be",
-      "updatedAt": 1795197688419
+      "officialId": "pc_5f7566c7fef74d92a8dfb139d5378d8c",
+      "updatedAt": 1795802512861
     },
     {
-      "id": "pc_fa750f8c49c84b8ab6b8d4e8d796fe7e",
+      "id": "pc_cdbf248505604601bf552a1870be65ad",
       "folderId": "folder_weekly_featured_flower",
-      "name": "咖波狗狗等烏龜公車",
-      "lat": 24.147636,
-      "lng": 120.667549,
+      "name": "阿羅拉六尾裝置藝術",
+      "lat": 43.067565,
+      "lng": 141.349271,
       "source": "OFFICIAL",
-      "officialId": "pc_fa750f8c49c84b8ab6b8d4e8d796fe7e",
-      "updatedAt": 1795197688419
+      "officialId": "pc_cdbf248505604601bf552a1870be65ad",
+      "updatedAt": 1795802512861
     },
     {
-      "id": "pc_4e4b189cbacc442192928ada81b81fcd",
+      "id": "pc_c25b47acde6d4531b669bd4e85da9684",
       "folderId": "folder_weekly_featured_flower",
-      "name": "巨型生日馬克杯",
-      "lat": 43.07191,
-      "lng": -89.395736,
+      "name": "舞技皮卡丘",
+      "lat": 35.003252,
+      "lng": 135.758654,
       "source": "OFFICIAL",
-      "officialId": "pc_4e4b189cbacc442192928ada81b81fcd",
-      "updatedAt": 1795197688419
+      "officialId": "pc_c25b47acde6d4531b669bd4e85da9684",
+      "updatedAt": 1795802512861
     },
     {
-      "id": "pc_6928785547d34a10a6355a1bc3362ada",
+      "id": "pc_34b427adf9a94cbcbda9a4c0a5858816",
       "folderId": "folder_weekly_featured_flower",
-      "name": "星之卡比",
-      "lat": 33.590103,
-      "lng": 130.410532,
+      "name": "大阪日本橋本店",
+      "lat": 34.661773,
+      "lng": 135.505905,
       "source": "OFFICIAL",
-      "officialId": "pc_6928785547d34a10a6355a1bc3362ada",
-      "updatedAt": 1795197688419
+      "officialId": "pc_34b427adf9a94cbcbda9a4c0a5858816",
+      "updatedAt": 1795802512861
     },
     {
-      "id": "pc_8c29e83837ea468f8901bbd9eaec29f6",
+      "id": "pc_8ce444a3086f4327b8ac20c43eb85bb5",
       "folderId": "folder_weekly_featured_flower",
-      "name": "喵喵們",
-      "lat": 35.458217,
-      "lng": 133.086279,
+      "name": "連絡通道飛天皮卡丘",
+      "lat": 35.775517,
+      "lng": 140.38633,
       "source": "OFFICIAL",
-      "officialId": "pc_8c29e83837ea468f8901bbd9eaec29f6",
-      "updatedAt": 1795197688419
+      "officialId": "pc_8ce444a3086f4327b8ac20c43eb85bb5",
+      "updatedAt": 1795802512861
     },
     {
-      "id": "pc_6cdefc9dca004fa894c31c363477ff61",
+      "id": "pc_808038b670b647eaaf8702adcf852dd0",
       "folderId": "folder_weekly_featured_flower",
-      "name": "貓桑咖啡",
-      "lat": 22.974396,
-      "lng": 120.212974,
+      "name": "爺爺寫的皮卡丘？",
+      "lat": 34.553459,
+      "lng": 133.707021,
       "source": "OFFICIAL",
-      "officialId": "pc_6cdefc9dca004fa894c31c363477ff61",
-      "updatedAt": 1795197688419
+      "officialId": "pc_808038b670b647eaaf8702adcf852dd0",
+      "updatedAt": 1795802512861
     },
     {
-      "id": "pc_e85ea0e16b3d4fc28a0003e4f14f707a",
+      "id": "pc_0986c356302c453aa312be4ccf83d586",
       "folderId": "folder_weekly_featured_flower",
-      "name": "Vivo City 長廊",
-      "lat": 1.263131,
-      "lng": 103.821909,
+      "name": "台北寶可夢中心",
+      "lat": 25.036344,
+      "lng": 121.567298,
       "source": "OFFICIAL",
-      "officialId": "pc_e85ea0e16b3d4fc28a0003e4f14f707a",
-      "updatedAt": 1795197688419
+      "officialId": "pc_0986c356302c453aa312be4ccf83d586",
+      "updatedAt": 1795802512861
     },
     {
-      "id": "pc_afaf6a9a9e50439ab4e4d823f0e48d05",
+      "id": "pc_e1a5f945be6c404a81dc607b0d5852bb",
       "folderId": "folder_weekly_featured_flower",
-      "name": "莫洛峰",
-      "lat": 54.448117,
-      "lng": 18.576672,
+      "name": "寶可夢井蓋「石卷」",
+      "lat": 38.433784,
+      "lng": 141.30308,
       "source": "OFFICIAL",
-      "officialId": "pc_afaf6a9a9e50439ab4e4d823f0e48d05",
-      "updatedAt": 1795197688419
+      "officialId": "pc_e1a5f945be6c404a81dc607b0d5852bb",
+      "updatedAt": 1795802512861
     },
     {
-      "id": "pc_ec541fafcf704d68a18f39ad2a7d2caf",
+      "id": "pc_77f978e1a6904acd93d824062edbf624",
       "folderId": "folder_weekly_featured_flower",
-      "name": "嵌牆甜甜圈",
-      "lat": 37.05773,
-      "lng": 140.896106,
+      "name": "皮卡丘の井",
+      "lat": 24.500586,
+      "lng": 120.684278,
       "source": "OFFICIAL",
-      "officialId": "pc_ec541fafcf704d68a18f39ad2a7d2caf",
-      "updatedAt": 1795197688419
+      "officialId": "pc_77f978e1a6904acd93d824062edbf624",
+      "updatedAt": 1795802512861
     },
     {
-      "id": "pc_c6c58159fbf1409699d9440c951bae29",
+      "id": "pc_a7cc636e37234c3ba3a9418ba154536c",
       "folderId": "folder_weekly_featured_flower",
-      "name": "米奇",
-      "lat": 35.634409,
-      "lng": 139.880169,
+      "name": "皮卡丘情侶",
+      "lat": 23.592063,
+      "lng": 120.35282,
       "source": "OFFICIAL",
-      "officialId": "pc_c6c58159fbf1409699d9440c951bae29",
-      "updatedAt": 1795197688419
+      "officialId": "pc_a7cc636e37234c3ba3a9418ba154536c",
+      "updatedAt": 1795802512861
     },
     {
-      "id": "pc_85ead1e903084419947070d82c42c04b",
+      "id": "pc_fa13d851f9fa4c00b2e6e9b26bd95e67",
       "folderId": "folder_weekly_featured_flower",
-      "name": "La Conga 霓虹起司漢堡",
-      "lat": -26.171664,
-      "lng": 28.20507,
+      "name": "皮卡什麼？",
+      "lat": 15.661589,
+      "lng": -92.140692,
       "source": "OFFICIAL",
-      "officialId": "pc_85ead1e903084419947070d82c42c04b",
-      "updatedAt": 1795197688419
+      "officialId": "pc_fa13d851f9fa4c00b2e6e9b26bd95e67",
+      "updatedAt": 1795802512861
     }
   ]
 }
