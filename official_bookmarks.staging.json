@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "OFFICIAL",
-  "updatedAt": 1796257772078,
+  "updatedAt": 1796257884319,
   "folders": [
     {
       "id": "folder_gold_pots",
@@ -226,23 +226,23 @@
     },
     {
       "id": "folder_weekly_featured",
-      "name": "0.[每周精選] 主題:水族館",
+      "name": "0.[每周精選] 主題:貓",
       "source": "OFFICIAL",
-      "updatedAt": 1796257772078
+      "updatedAt": 1796257884319
     },
     {
       "id": "folder_weekly_featured_mushroom",
-      "name": "[菇] 主題: 水族館",
+      "name": "[菇] 主題: 貓",
       "parentId": "folder_weekly_featured",
       "source": "OFFICIAL",
-      "updatedAt": 1796257772078
+      "updatedAt": 1796257884319
     },
     {
       "id": "folder_weekly_featured_flower",
-      "name": "[花] 主題: 水族館",
+      "name": "[花] 主題: 貓",
       "parentId": "folder_weekly_featured",
       "source": "OFFICIAL",
-      "updatedAt": 1796257772078
+      "updatedAt": 1796257884319
     }
   ],
   "bookmarks": [
@@ -1787,64 +1787,204 @@
       "updatedAt": 1794660962395
     },
     {
-      "id": "pc_f4f552414c8f45cbb072d02ea7b94c31",
+      "id": "pc_376b9e7fb2e247a08e14e0ca3790ca51",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "坎登冒險水族館魚群裝置",
-      "lat": 39.944942,
-      "lng": -75.131445,
+      "name": "雙貓作品",
+      "lat": 11.945642,
+      "lng": 108.407969,
       "source": "OFFICIAL",
-      "officialId": "pc_f4f552414c8f45cbb072d02ea7b94c31",
-      "updatedAt": 1796257772078
+      "officialId": "pc_376b9e7fb2e247a08e14e0ca3790ca51",
+      "updatedAt": 1796257884319
     },
     {
-      "id": "pc_1347340c11a8455a89627e89bcd4396a",
+      "id": "pc_2b291a03af3540a1aa5f18b50d779288",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "迎賓的鯨鯊",
-      "lat": 26.693507,
-      "lng": 127.877951,
+      "name": "樹根上的貓",
+      "lat": 41.77453,
+      "lng": 140.727422,
       "source": "OFFICIAL",
-      "officialId": "pc_1347340c11a8455a89627e89bcd4396a",
-      "updatedAt": 1796257772078
+      "officialId": "pc_2b291a03af3540a1aa5f18b50d779288",
+      "updatedAt": 1796257884319
     },
     {
-      "id": "pc_fe9e0743243a4d9f8f64b78739f36395",
-      "folderId": "folder_weekly_featured_flower",
-      "name": "美麗海水族館大水槽",
-      "lat": 26.694552,
-      "lng": 127.878188,
+      "id": "pc_aed140f8856e4150a27dad64179dd49e",
+      "folderId": "folder_weekly_featured_mushroom",
+      "name": "星夜貓咪",
+      "lat": 41.96446,
+      "lng": -76.510632,
       "source": "OFFICIAL",
-      "officialId": "pc_fe9e0743243a4d9f8f64b78739f36395",
-      "updatedAt": 1796257772078
+      "officialId": "pc_aed140f8856e4150a27dad64179dd49e",
+      "updatedAt": 1796257884319
     },
     {
-      "id": "pc_5e2ec132052d4a65b855c324a8f2aca4",
-      "folderId": "folder_weekly_featured_flower",
-      "name": "神戶都市型水族館",
-      "lat": 34.683,
-      "lng": 135.1935,
+      "id": "pc_ce708098bcb344e38fdbe8a78998fd61",
+      "folderId": "folder_weekly_featured_mushroom",
+      "name": "太空貓",
+      "lat": -37.651976,
+      "lng": 145.020414,
       "source": "OFFICIAL",
-      "officialId": "pc_5e2ec132052d4a65b855c324a8f2aca4",
-      "updatedAt": 1796257772078
+      "officialId": "pc_ce708098bcb344e38fdbe8a78998fd61",
+      "updatedAt": 1796257884319
     },
     {
-      "id": "pc_fea5638f45cd47f882554d29473a02cb",
-      "folderId": "folder_weekly_featured_flower",
-      "name": "休士頓水族館摩天輪",
-      "lat": 29.763865,
-      "lng": -95.368019,
+      "id": "pc_bcf9d2b6a5de4049bb24be320841fd4c",
+      "folderId": "folder_weekly_featured_mushroom",
+      "name": "貓壁畫",
+      "lat": 25.665866,
+      "lng": -100.412802,
       "source": "OFFICIAL",
-      "officialId": "pc_fea5638f45cd47f882554d29473a02cb",
-      "updatedAt": 1796257772078
+      "officialId": "pc_bcf9d2b6a5de4049bb24be320841fd4c",
+      "updatedAt": 1796257884319
     },
     {
-      "id": "pc_82c7e4097bd947ce8ff0186efdf0cfc0",
-      "folderId": "folder_weekly_featured_flower",
-      "name": "水族館壁畫",
-      "lat": 20.759048,
-      "lng": -86.95902,
+      "id": "pc_5f7338115c114ac6acc1dd318db10b28",
+      "folderId": "folder_weekly_featured_mushroom",
+      "name": "完美貓咪壁畫",
+      "lat": 33.606386,
+      "lng": -112.063591,
       "source": "OFFICIAL",
-      "officialId": "pc_82c7e4097bd947ce8ff0186efdf0cfc0",
-      "updatedAt": 1796257772078
+      "officialId": "pc_5f7338115c114ac6acc1dd318db10b28",
+      "updatedAt": 1796257884319
+    },
+    {
+      "id": "pc_f154438e8b65421f91bb661104ca807e",
+      "folderId": "folder_weekly_featured_mushroom",
+      "name": "第二航廈睡貓",
+      "lat": 49.00098,
+      "lng": 2.585445,
+      "source": "OFFICIAL",
+      "officialId": "pc_f154438e8b65421f91bb661104ca807e",
+      "updatedAt": 1796257884319
+    },
+    {
+      "id": "pc_5fc1ed7cf4b14438a02e0adfdf137e63",
+      "folderId": "folder_weekly_featured_mushroom",
+      "name": "嘉義公車路龍貓",
+      "lat": 23.592118,
+      "lng": 120.355486,
+      "source": "OFFICIAL",
+      "officialId": "pc_5fc1ed7cf4b14438a02e0adfdf137e63",
+      "updatedAt": 1796257884319
+    },
+    {
+      "id": "pc_900653ad22574c0483524696146a9c27",
+      "folderId": "folder_weekly_featured_mushroom",
+      "name": "群貓壁畫",
+      "lat": 1.447905,
+      "lng": 124.824789,
+      "source": "OFFICIAL",
+      "officialId": "pc_900653ad22574c0483524696146a9c27",
+      "updatedAt": 1796257884319
+    },
+    {
+      "id": "pc_3ddfd709a67c41028a19a0d5c69339da",
+      "folderId": "folder_weekly_featured_mushroom",
+      "name": "忠實朋友(貓)",
+      "lat": 50.897902,
+      "lng": 34.809139,
+      "source": "OFFICIAL",
+      "officialId": "pc_3ddfd709a67c41028a19a0d5c69339da",
+      "updatedAt": 1796257884319
+    },
+    {
+      "id": "pc_dfeb8dd4a35b4f28a9372985c9449893",
+      "folderId": "folder_weekly_featured_flower",
+      "name": "窺探的小貓",
+      "lat": 35.384985,
+      "lng": 139.929237,
+      "source": "OFFICIAL",
+      "officialId": "pc_dfeb8dd4a35b4f28a9372985c9449893",
+      "updatedAt": 1796257884319
+    },
+    {
+      "id": "pc_872d61c388ce47199cd18c64a0845818",
+      "folderId": "folder_weekly_featured_flower",
+      "name": "貨櫃上的貓",
+      "lat": 25.008002,
+      "lng": 121.26188,
+      "source": "OFFICIAL",
+      "officialId": "pc_872d61c388ce47199cd18c64a0845818",
+      "updatedAt": 1796257884319
+    },
+    {
+      "id": "pc_c3b03acabb9a427aa275a4ea7421ff60",
+      "folderId": "folder_weekly_featured_flower",
+      "name": "彩色貓",
+      "lat": -3.090779,
+      "lng": -60.044453,
+      "source": "OFFICIAL",
+      "officialId": "pc_c3b03acabb9a427aa275a4ea7421ff60",
+      "updatedAt": 1796257884319
+    },
+    {
+      "id": "pc_e58cec4976ab416aaa017a04fd02d973",
+      "folderId": "folder_weekly_featured_flower",
+      "name": "貓狗壁畫",
+      "lat": 42.313007,
+      "lng": -122.862869,
+      "source": "OFFICIAL",
+      "officialId": "pc_e58cec4976ab416aaa017a04fd02d973",
+      "updatedAt": 1796257884319
+    },
+    {
+      "id": "pc_1b55e81ac00d4021a201e35ca9c94a61",
+      "folderId": "folder_weekly_featured_flower",
+      "name": "貓",
+      "lat": 22.506878,
+      "lng": -98.05695,
+      "source": "OFFICIAL",
+      "officialId": "pc_1b55e81ac00d4021a201e35ca9c94a61",
+      "updatedAt": 1796257884319
+    },
+    {
+      "id": "pc_89f115b6083a4187afae9d7d9e95e8dc",
+      "folderId": "folder_weekly_featured_flower",
+      "name": "好ㄘ",
+      "lat": 22.988268,
+      "lng": 120.160535,
+      "source": "OFFICIAL",
+      "officialId": "pc_89f115b6083a4187afae9d7d9e95e8dc",
+      "updatedAt": 1796257884319
+    },
+    {
+      "id": "pc_f594af5d6ad14b6c9e1168c373f05543",
+      "folderId": "folder_weekly_featured_flower",
+      "name": "三麗鷗 布丁狗抱無嘴貓",
+      "lat": 35.709684,
+      "lng": 139.773121,
+      "source": "OFFICIAL",
+      "officialId": "pc_f594af5d6ad14b6c9e1168c373f05543",
+      "updatedAt": 1796257884319
+    },
+    {
+      "id": "pc_8c29e83837ea468f8901bbd9eaec29f6",
+      "folderId": "folder_weekly_featured_flower",
+      "name": "喵喵們",
+      "lat": 35.458217,
+      "lng": 133.086279,
+      "source": "OFFICIAL",
+      "officialId": "pc_8c29e83837ea468f8901bbd9eaec29f6",
+      "updatedAt": 1796257884319
+    },
+    {
+      "id": "pc_67df569932be46839c13f9610a8f0299",
+      "folderId": "folder_weekly_featured_flower",
+      "name": "NJS兔子",
+      "lat": 37.54425,
+      "lng": 127.05894,
+      "source": "OFFICIAL",
+      "officialId": "pc_67df569932be46839c13f9610a8f0299",
+      "updatedAt": 1796257884319
+    },
+    {
+      "id": "pc_d02413bed32148ffa2278f75010525a3",
+      "folderId": "folder_weekly_featured_flower",
+      "name": "茉莉與貓貓",
+      "lat": 25.069929,
+      "lng": 121.365795,
+      "source": "OFFICIAL",
+      "officialId": "pc_d02413bed32148ffa2278f75010525a3",
+      "updatedAt": 1796257884319
     }
   ]
 }
