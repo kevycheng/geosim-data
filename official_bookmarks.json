@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "OFFICIAL",
-  "updatedAt": 1795197688419,
+  "updatedAt": 1796262485760,
   "folders": [
     {
       "id": "folder_gold_pots",
@@ -226,23 +226,23 @@
     },
     {
       "id": "folder_weekly_featured",
-      "name": "0.[每周精選] 主題:咖啡店",
+      "name": "0.[每周精選] 主題:銀白雪景",
       "source": "OFFICIAL",
-      "updatedAt": 1795197688419
+      "updatedAt": 1796262485760
     },
     {
       "id": "folder_weekly_featured_mushroom",
-      "name": "[菇] 主題: 咖啡店",
+      "name": "[菇] 主題: 銀白雪景",
       "parentId": "folder_weekly_featured",
       "source": "OFFICIAL",
-      "updatedAt": 1795197688419
+      "updatedAt": 1796262485760
     },
     {
       "id": "folder_weekly_featured_flower",
-      "name": "[花] 主題: 咖啡店",
+      "name": "[花] 主題: 銀白雪景",
       "parentId": "folder_weekly_featured",
       "source": "OFFICIAL",
-      "updatedAt": 1795197688419
+      "updatedAt": 1796262485760
     }
   ],
   "bookmarks": [
@@ -1787,204 +1787,204 @@
       "updatedAt": 1794660962395
     },
     {
-      "id": "pc_cf1e2f78e95f41068e390a392e5a5ee3",
+      "id": "cmm7golr4002aoj01m14ms8ds",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "落合公園休憩亭",
-      "lat": 35.269696,
-      "lng": 136.987677,
+      "name": "新道峠第一展望台",
+      "lat": 35.547522,
+      "lng": 138.734596,
       "source": "OFFICIAL",
-      "officialId": "pc_cf1e2f78e95f41068e390a392e5a5ee3",
-      "updatedAt": 1795197688419
+      "officialId": "cmm7golr4002aoj01m14ms8ds",
+      "updatedAt": 1796262485760
     },
     {
-      "id": "pc_ada75fcd6da9439a8a2ed93f2898e076",
+      "id": "pc_a2a0d8a9546a45c39e3991a0bab58b56",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "帕潘羅特霍恩峰",
-      "lat": 46.742549,
-      "lng": 9.597328,
+      "name": "岩見澤紅磚雪夜工場",
+      "lat": 43.206522,
+      "lng": 141.759673,
       "source": "OFFICIAL",
-      "officialId": "pc_ada75fcd6da9439a8a2ed93f2898e076",
-      "updatedAt": 1795197688419
+      "officialId": "pc_a2a0d8a9546a45c39e3991a0bab58b56",
+      "updatedAt": 1796262485760
     },
     {
-      "id": "pc_619bd157ab804319910922f7699d0d1d",
+      "id": "cmm7gkifm000yoj01kaq35umv",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "姆明",
-      "lat": 37.656986,
-      "lng": 126.668483,
+      "name": "真狩村雪原大花",
+      "lat": 42.753453,
+      "lng": 140.844989,
       "source": "OFFICIAL",
-      "officialId": "pc_619bd157ab804319910922f7699d0d1d",
-      "updatedAt": 1795197688419
+      "officialId": "cmm7gkifm000yoj01kaq35umv",
+      "updatedAt": 1796262485760
     },
     {
-      "id": "pc_3340d3bd46be4308bde96c02ec7e0c07",
+      "id": "cmm7yekwq00f3ok01uo8o55il",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "團聚咖啡屋",
-      "lat": 39.88874,
-      "lng": -104.780001,
+      "name": "蒙大拿雪山木屋",
+      "lat": 45.355137,
+      "lng": -110.726899,
       "source": "OFFICIAL",
-      "officialId": "pc_3340d3bd46be4308bde96c02ec7e0c07",
-      "updatedAt": 1795197688419
+      "officialId": "cmm7yekwq00f3ok01uo8o55il",
+      "updatedAt": 1796262485760
     },
     {
-      "id": "pc_15cf2924210d47608dc7f3fa2d888d1e",
+      "id": "pc_fe6e5ab3531c4a29bdedd7c68730ac5f",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "喫茶店リゲル",
-      "lat": 34.927033,
-      "lng": 135.716752,
+      "name": "阿爾卑斯帕隆雪山小屋",
+      "lat": 46.026913,
+      "lng": 11.059086,
       "source": "OFFICIAL",
-      "officialId": "pc_15cf2924210d47608dc7f3fa2d888d1e",
-      "updatedAt": 1795197688419
+      "officialId": "pc_fe6e5ab3531c4a29bdedd7c68730ac5f",
+      "updatedAt": 1796262485760
     },
     {
-      "id": "pc_cdd876331de44011a0a833339ac3e643",
+      "id": "pc_598c93ec411c48eca75799efdeb46f74",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "植物園咖啡館",
-      "lat": 48.162725,
-      "lng": 11.50033,
+      "name": "音更美林白樺雪道",
+      "lat": 43.045425,
+      "lng": 143.172538,
       "source": "OFFICIAL",
-      "officialId": "pc_cdd876331de44011a0a833339ac3e643",
-      "updatedAt": 1795197688419
+      "officialId": "pc_598c93ec411c48eca75799efdeb46f74",
+      "updatedAt": 1796262485760
     },
     {
-      "id": "pc_e265447e10be4abd9da8d2c97e9761d4",
+      "id": "pc_5588918de50e456da1c6df59a7657f2d",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "貓咖啡壁畫",
-      "lat": 33.133703,
-      "lng": -117.229409,
+      "name": "喬治王子城雪林木屋",
+      "lat": 53.966195,
+      "lng": -122.892008,
       "source": "OFFICIAL",
-      "officialId": "pc_e265447e10be4abd9da8d2c97e9761d4",
-      "updatedAt": 1795197688419
+      "officialId": "pc_5588918de50e456da1c6df59a7657f2d",
+      "updatedAt": 1796262485760
     },
     {
-      "id": "pc_b70275a9717f4d8991b3458ad0504892",
+      "id": "pc_71887f7510654a2db581ffac8c1b938d",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "義式壁畫",
-      "lat": 39.159196,
-      "lng": -77.277885,
+      "name": "策馬特・馬特洪峰雪景",
+      "lat": 46.016567,
+      "lng": 7.787511,
       "source": "OFFICIAL",
-      "officialId": "pc_b70275a9717f4d8991b3458ad0504892",
-      "updatedAt": 1795197688419
+      "officialId": "pc_71887f7510654a2db581ffac8c1b938d",
+      "updatedAt": 1796262485760
     },
     {
-      "id": "pc_368f5c3601044601942a8b0c265db211",
+      "id": "pc_c3d44ab14dcf4e3bad8ee58fef3a27a8",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "人道協會彩繪電箱",
-      "lat": 37.419139,
-      "lng": -121.890496,
+      "name": "挪威峽灣雪港 Norddal",
+      "lat": 62.25382,
+      "lng": 7.22677,
       "source": "OFFICIAL",
-      "officialId": "pc_368f5c3601044601942a8b0c265db211",
-      "updatedAt": 1795197688419
+      "officialId": "pc_c3d44ab14dcf4e3bad8ee58fef3a27a8",
+      "updatedAt": 1796262485760
     },
     {
-      "id": "pc_7ccccca39c764361acdcbe24706f71be",
+      "id": "pc_47c20f402d8f445e90122c8dc07600c4",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "窗邊懶貓",
-      "lat": 11.461058,
-      "lng": 106.629226,
+      "name": "拉普蘭雪嶺夕照",
+      "lat": 67.982894,
+      "lng": 24.109907,
       "source": "OFFICIAL",
-      "officialId": "pc_7ccccca39c764361acdcbe24706f71be",
-      "updatedAt": 1795197688419
+      "officialId": "pc_47c20f402d8f445e90122c8dc07600c4",
+      "updatedAt": 1796262485760
     },
     {
-      "id": "pc_fa750f8c49c84b8ab6b8d4e8d796fe7e",
+      "id": "pc_5cc5a414cd9748d59edd7366925daa36",
       "folderId": "folder_weekly_featured_flower",
-      "name": "咖波狗狗等烏龜公車",
-      "lat": 24.147636,
-      "lng": 120.667549,
+      "name": "札幌月寒公園雪中涼亭",
+      "lat": 43.032845,
+      "lng": 141.389816,
       "source": "OFFICIAL",
-      "officialId": "pc_fa750f8c49c84b8ab6b8d4e8d796fe7e",
-      "updatedAt": 1795197688419
+      "officialId": "pc_5cc5a414cd9748d59edd7366925daa36",
+      "updatedAt": 1796262485760
     },
     {
-      "id": "pc_4e4b189cbacc442192928ada81b81fcd",
+      "id": "pc_1de3c2fe356d439bb1e43782a6d5926b",
       "folderId": "folder_weekly_featured_flower",
-      "name": "巨型生日馬克杯",
-      "lat": 43.07191,
-      "lng": -89.395736,
+      "name": "喜馬拉雅雪山神廟",
+      "lat": 30.735181,
+      "lng": 79.066865,
       "source": "OFFICIAL",
-      "officialId": "pc_4e4b189cbacc442192928ada81b81fcd",
-      "updatedAt": 1795197688419
+      "officialId": "pc_1de3c2fe356d439bb1e43782a6d5926b",
+      "updatedAt": 1796262485760
     },
     {
-      "id": "pc_6928785547d34a10a6355a1bc3362ada",
+      "id": "pc_44f37a6b0fe0460683787126ae10dcd3",
       "folderId": "folder_weekly_featured_flower",
-      "name": "星之卡比",
-      "lat": 33.590103,
-      "lng": 130.410532,
+      "name": "葛納葛特冰河展望台",
+      "lat": 45.983289,
+      "lng": 7.783377,
       "source": "OFFICIAL",
-      "officialId": "pc_6928785547d34a10a6355a1bc3362ada",
-      "updatedAt": 1795197688419
+      "officialId": "pc_44f37a6b0fe0460683787126ae10dcd3",
+      "updatedAt": 1796262485760
     },
     {
-      "id": "pc_8c29e83837ea468f8901bbd9eaec29f6",
+      "id": "pc_5c467879f1274d76a38e891177e026c9",
       "folderId": "folder_weekly_featured_flower",
-      "name": "喵喵們",
-      "lat": 35.458217,
-      "lng": 133.086279,
+      "name": "坎莫爾雪林荒野公園",
+      "lat": 51.051862,
+      "lng": -115.319375,
       "source": "OFFICIAL",
-      "officialId": "pc_8c29e83837ea468f8901bbd9eaec29f6",
-      "updatedAt": 1795197688419
+      "officialId": "pc_5c467879f1274d76a38e891177e026c9",
+      "updatedAt": 1796262485760
     },
     {
-      "id": "pc_6cdefc9dca004fa894c31c363477ff61",
+      "id": "pc_93988d60f56d4ab382f9739913fbc5e6",
       "folderId": "folder_weekly_featured_flower",
-      "name": "貓桑咖啡",
-      "lat": 22.974396,
-      "lng": 120.212974,
+      "name": "齊勒河谷雪夜樂園",
+      "lat": 47.231321,
+      "lng": 11.878589,
       "source": "OFFICIAL",
-      "officialId": "pc_6cdefc9dca004fa894c31c363477ff61",
-      "updatedAt": 1795197688419
+      "officialId": "pc_93988d60f56d4ab382f9739913fbc5e6",
+      "updatedAt": 1796262485760
     },
     {
-      "id": "pc_e85ea0e16b3d4fc28a0003e4f14f707a",
+      "id": "pc_b1dcdb8a6e0f47c8814e946592ce7a13",
       "folderId": "folder_weekly_featured_flower",
-      "name": "Vivo City 長廊",
-      "lat": 1.263131,
-      "lng": 103.821909,
+      "name": "東京增上寺雪夜安國殿",
+      "lat": 35.65783,
+      "lng": 139.74852,
       "source": "OFFICIAL",
-      "officialId": "pc_e85ea0e16b3d4fc28a0003e4f14f707a",
-      "updatedAt": 1795197688419
+      "officialId": "pc_b1dcdb8a6e0f47c8814e946592ce7a13",
+      "updatedAt": 1796262485760
     },
     {
-      "id": "pc_afaf6a9a9e50439ab4e4d823f0e48d05",
+      "id": "pc_c67cdd346b1c43ec9d724d2650daca3f",
       "folderId": "folder_weekly_featured_flower",
-      "name": "莫洛峰",
-      "lat": 54.448117,
-      "lng": 18.576672,
+      "name": "卡加利雪池涼亭夕照",
+      "lat": 51.137699,
+      "lng": -114.222563,
       "source": "OFFICIAL",
-      "officialId": "pc_afaf6a9a9e50439ab4e4d823f0e48d05",
-      "updatedAt": 1795197688419
+      "officialId": "pc_c67cdd346b1c43ec9d724d2650daca3f",
+      "updatedAt": 1796262485760
     },
     {
-      "id": "pc_ec541fafcf704d68a18f39ad2a7d2caf",
+      "id": "pc_914219e95c204e85ba5e3417d34ad2fb",
       "folderId": "folder_weekly_featured_flower",
-      "name": "嵌牆甜甜圈",
-      "lat": 37.05773,
-      "lng": 140.896106,
+      "name": "十和田神社雪杉參道",
+      "lat": 40.433049,
+      "lng": 140.892454,
       "source": "OFFICIAL",
-      "officialId": "pc_ec541fafcf704d68a18f39ad2a7d2caf",
-      "updatedAt": 1795197688419
+      "officialId": "pc_914219e95c204e85ba5e3417d34ad2fb",
+      "updatedAt": 1796262485760
     },
     {
-      "id": "pc_c6c58159fbf1409699d9440c951bae29",
+      "id": "pc_df9b4b3b46d3448daf1a56c180aff8c6",
       "folderId": "folder_weekly_featured_flower",
-      "name": "米奇",
-      "lat": 35.634409,
-      "lng": 139.880169,
+      "name": "班夫國家公園冰河雪溪",
+      "lat": 51.170166,
+      "lng": -115.56491,
       "source": "OFFICIAL",
-      "officialId": "pc_c6c58159fbf1409699d9440c951bae29",
-      "updatedAt": 1795197688419
+      "officialId": "pc_df9b4b3b46d3448daf1a56c180aff8c6",
+      "updatedAt": 1796262485760
     },
     {
-      "id": "pc_85ead1e903084419947070d82c42c04b",
+      "id": "pc_b3f36aabc8504ce18b981ec6bf819248",
       "folderId": "folder_weekly_featured_flower",
-      "name": "La Conga 霓虹起司漢堡",
-      "lat": -26.171664,
-      "lng": 28.20507,
+      "name": "少女峰小夏戴克雪山車站",
+      "lat": 46.585014,
+      "lng": 7.960664,
       "source": "OFFICIAL",
-      "officialId": "pc_85ead1e903084419947070d82c42c04b",
-      "updatedAt": 1795197688419
+      "officialId": "pc_b3f36aabc8504ce18b981ec6bf819248",
+      "updatedAt": 1796262485760
     }
   ]
 }
