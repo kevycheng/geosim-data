@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "OFFICIAL",
-  "updatedAt": 1796262485760,
+  "updatedAt": 1796407262425,
   "folders": [
     {
       "id": "folder_gold_pots",
@@ -226,23 +226,23 @@
     },
     {
       "id": "folder_weekly_featured",
-      "name": "0.[每周精選] 主題:銀白雪景",
+      "name": "0.[每周精選] 主題:璀璨夜景/冬夜點燈",
       "source": "OFFICIAL",
-      "updatedAt": 1796262485760
+      "updatedAt": 1796407262425
     },
     {
       "id": "folder_weekly_featured_mushroom",
-      "name": "[菇] 主題: 銀白雪景",
+      "name": "[菇] 主題: 璀璨夜景/冬夜點燈",
       "parentId": "folder_weekly_featured",
       "source": "OFFICIAL",
-      "updatedAt": 1796262485760
+      "updatedAt": 1796407262425
     },
     {
       "id": "folder_weekly_featured_flower",
-      "name": "[花] 主題: 銀白雪景",
+      "name": "[花] 主題: 璀璨夜景/冬夜點燈",
       "parentId": "folder_weekly_featured",
       "source": "OFFICIAL",
-      "updatedAt": 1796262485760
+      "updatedAt": 1796407262425
     }
   ],
   "bookmarks": [
@@ -1787,204 +1787,204 @@
       "updatedAt": 1794660962395
     },
     {
-      "id": "cmm7golr4002aoj01m14ms8ds",
-      "folderId": "folder_weekly_featured_mushroom",
-      "name": "新道峠第一展望台",
-      "lat": 35.547522,
-      "lng": 138.734596,
-      "source": "OFFICIAL",
-      "officialId": "cmm7golr4002aoj01m14ms8ds",
-      "updatedAt": 1796262485760
-    },
-    {
       "id": "pc_a2a0d8a9546a45c39e3991a0bab58b56",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "岩見澤紅磚雪夜工場",
+      "name": "旧北海道炭礦鉄道岩見沢工場",
       "lat": 43.206522,
       "lng": 141.759673,
       "source": "OFFICIAL",
       "officialId": "pc_a2a0d8a9546a45c39e3991a0bab58b56",
-      "updatedAt": 1796262485760
+      "updatedAt": 1796407262425
     },
     {
-      "id": "cmm7gkifm000yoj01kaq35umv",
+      "id": "pc_87fc72d603a646cf9598328137871817",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "真狩村雪原大花",
-      "lat": 42.753453,
-      "lng": 140.844989,
+      "name": "三日月山展望台",
+      "lat": 27.097959,
+      "lng": 142.188321,
       "source": "OFFICIAL",
-      "officialId": "cmm7gkifm000yoj01kaq35umv",
-      "updatedAt": 1796262485760
+      "officialId": "pc_87fc72d603a646cf9598328137871817",
+      "updatedAt": 1796407262425
     },
     {
-      "id": "cmm7yekwq00f3ok01uo8o55il",
+      "id": "pc_2a14b10715ac48cdbe1d1ad41c1d6b13",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "蒙大拿雪山木屋",
-      "lat": 45.355137,
-      "lng": -110.726899,
+      "name": "天空の響き",
+      "lat": 34.153386,
+      "lng": 135.604234,
       "source": "OFFICIAL",
-      "officialId": "cmm7yekwq00f3ok01uo8o55il",
-      "updatedAt": 1796262485760
+      "officialId": "pc_2a14b10715ac48cdbe1d1ad41c1d6b13",
+      "updatedAt": 1796407262425
     },
     {
-      "id": "pc_fe6e5ab3531c4a29bdedd7c68730ac5f",
+      "id": "cmm7yuhif00kfok01bfsifkez",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "阿爾卑斯帕隆雪山小屋",
-      "lat": 46.026913,
-      "lng": 11.059086,
+      "name": "Verbúõ í Stağardal í Súgandafirõi",
+      "lat": 66.12395,
+      "lng": -23.567529,
       "source": "OFFICIAL",
-      "officialId": "pc_fe6e5ab3531c4a29bdedd7c68730ac5f",
-      "updatedAt": 1796262485760
+      "officialId": "cmm7yuhif00kfok01bfsifkez",
+      "updatedAt": 1796407262425
     },
     {
-      "id": "pc_598c93ec411c48eca75799efdeb46f74",
+      "id": "pc_ef79dc6d548e4087b7e26bc2358400a1",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "音更美林白樺雪道",
-      "lat": 43.045425,
-      "lng": 143.172538,
+      "name": "Perttelin kirkko",
+      "lat": 60.446965,
+      "lng": 23.250156,
       "source": "OFFICIAL",
-      "officialId": "pc_598c93ec411c48eca75799efdeb46f74",
-      "updatedAt": 1796262485760
+      "officialId": "pc_ef79dc6d548e4087b7e26bc2358400a1",
+      "updatedAt": 1796407262425
     },
     {
-      "id": "pc_5588918de50e456da1c6df59a7657f2d",
+      "id": "pc_ef8eba119ea440cab11fc49379243295",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "喬治王子城雪林木屋",
-      "lat": 53.966195,
-      "lng": -122.892008,
+      "name": "Windmill",
+      "lat": 52.750845,
+      "lng": 11.313876,
       "source": "OFFICIAL",
-      "officialId": "pc_5588918de50e456da1c6df59a7657f2d",
-      "updatedAt": 1796262485760
+      "officialId": "pc_ef8eba119ea440cab11fc49379243295",
+      "updatedAt": 1796407262425
     },
     {
-      "id": "pc_71887f7510654a2db581ffac8c1b938d",
+      "id": "pc_512e69513f3a4a138668eed209819023",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "策馬特・馬特洪峰雪景",
-      "lat": 46.016567,
-      "lng": 7.787511,
+      "name": "滑川神社本殿",
+      "lat": 37.322749,
+      "lng": 140.368045,
       "source": "OFFICIAL",
-      "officialId": "pc_71887f7510654a2db581ffac8c1b938d",
-      "updatedAt": 1796262485760
+      "officialId": "pc_512e69513f3a4a138668eed209819023",
+      "updatedAt": 1796407262425
     },
     {
-      "id": "pc_c3d44ab14dcf4e3bad8ee58fef3a27a8",
+      "id": "pc_b6e17fd1b56147c88196546fd61be434",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "挪威峽灣雪港 Norddal",
-      "lat": 62.25382,
-      "lng": 7.22677,
+      "name": "Fuente Gran Via-Pau Clarís",
+      "lat": 41.390524,
+      "lng": 2.170194,
       "source": "OFFICIAL",
-      "officialId": "pc_c3d44ab14dcf4e3bad8ee58fef3a27a8",
-      "updatedAt": 1796262485760
+      "officialId": "pc_b6e17fd1b56147c88196546fd61be434",
+      "updatedAt": 1796407262425
     },
     {
-      "id": "pc_47c20f402d8f445e90122c8dc07600c4",
+      "id": "pc_292eab4d26324f39b6829fbc7b12c55f",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "拉普蘭雪嶺夕照",
-      "lat": 67.982894,
-      "lng": 24.109907,
+      "name": "월지 3호 복원 건물",
+      "lat": 35.835067,
+      "lng": 129.22597,
       "source": "OFFICIAL",
-      "officialId": "pc_47c20f402d8f445e90122c8dc07600c4",
-      "updatedAt": 1796262485760
+      "officialId": "pc_292eab4d26324f39b6829fbc7b12c55f",
+      "updatedAt": 1796407262425
     },
     {
-      "id": "pc_5cc5a414cd9748d59edd7366925daa36",
+      "id": "pc_e4ef7f4541c04397964c1d5e7e9f69d4",
+      "folderId": "folder_weekly_featured_mushroom",
+      "name": "WW2: Bunker",
+      "lat": 70.074567,
+      "lng": 29.802155,
+      "source": "OFFICIAL",
+      "officialId": "pc_e4ef7f4541c04397964c1d5e7e9f69d4",
+      "updatedAt": 1796407262425
+    },
+    {
+      "id": "pc_a5526d1b972c46cf9d7a4f12b67301bb",
       "folderId": "folder_weekly_featured_flower",
-      "name": "札幌月寒公園雪中涼亭",
-      "lat": 43.032845,
-      "lng": 141.389816,
+      "name": "教林坊",
+      "lat": 35.138166,
+      "lng": 136.164585,
       "source": "OFFICIAL",
-      "officialId": "pc_5cc5a414cd9748d59edd7366925daa36",
-      "updatedAt": 1796262485760
+      "officialId": "pc_a5526d1b972c46cf9d7a4f12b67301bb",
+      "updatedAt": 1796407262425
     },
     {
-      "id": "pc_1de3c2fe356d439bb1e43782a6d5926b",
+      "id": "pc_744bcd2ce69f4ad4b6c6f9a9f2e9e3b8",
       "folderId": "folder_weekly_featured_flower",
-      "name": "喜馬拉雅雪山神廟",
-      "lat": 30.735181,
-      "lng": 79.066865,
+      "name": "Chiesa Di Ronco",
+      "lat": 45.826738,
+      "lng": 8.381558,
       "source": "OFFICIAL",
-      "officialId": "pc_1de3c2fe356d439bb1e43782a6d5926b",
-      "updatedAt": 1796262485760
+      "officialId": "pc_744bcd2ce69f4ad4b6c6f9a9f2e9e3b8",
+      "updatedAt": 1796407262425
     },
     {
-      "id": "pc_44f37a6b0fe0460683787126ae10dcd3",
+      "id": "pc_463b9cc0de53408898dfad3f840d5e68",
       "folderId": "folder_weekly_featured_flower",
-      "name": "葛納葛特冰河展望台",
-      "lat": 45.983289,
-      "lng": 7.783377,
+      "name": "ART GRACE WEDDING SQUARE 大聖堂",
+      "lat": 35.164057,
+      "lng": 136.884232,
       "source": "OFFICIAL",
-      "officialId": "pc_44f37a6b0fe0460683787126ae10dcd3",
-      "updatedAt": 1796262485760
+      "officialId": "pc_463b9cc0de53408898dfad3f840d5e68",
+      "updatedAt": 1796407262425
     },
     {
-      "id": "pc_5c467879f1274d76a38e891177e026c9",
+      "id": "pc_3a16cc07ebb646c0b8c199da1a21fa16",
       "folderId": "folder_weekly_featured_flower",
-      "name": "坎莫爾雪林荒野公園",
-      "lat": 51.051862,
-      "lng": -115.319375,
+      "name": "Church of the Good Shepherd",
+      "lat": -44.003393,
+      "lng": 170.482453,
       "source": "OFFICIAL",
-      "officialId": "pc_5c467879f1274d76a38e891177e026c9",
-      "updatedAt": 1796262485760
+      "officialId": "pc_3a16cc07ebb646c0b8c199da1a21fa16",
+      "updatedAt": 1796407262425
+    },
+    {
+      "id": "pc_1abd07ca598e4a34b4bb81b480e7c25d",
+      "folderId": "folder_weekly_featured_flower",
+      "name": "光のトンネル",
+      "lat": 35.079833,
+      "lng": 136.704991,
+      "source": "OFFICIAL",
+      "officialId": "pc_1abd07ca598e4a34b4bb81b480e7c25d",
+      "updatedAt": 1796407262425
+    },
+    {
+      "id": "pc_bce81e65824f4d44b1a4b0de031a99e0",
+      "folderId": "folder_weekly_featured_flower",
+      "name": "Subaru Telescope",
+      "lat": 19.825509,
+      "lng": -155.475675,
+      "source": "OFFICIAL",
+      "officialId": "pc_bce81e65824f4d44b1a4b0de031a99e0",
+      "updatedAt": 1796407262425
+    },
+    {
+      "id": "pc_9edd6f0cd29d4c3c81569e2b157e57a3",
+      "folderId": "folder_weekly_featured_flower",
+      "name": "Frame Art Installation",
+      "lat": 24.437105,
+      "lng": 39.61611,
+      "source": "OFFICIAL",
+      "officialId": "pc_9edd6f0cd29d4c3c81569e2b157e57a3",
+      "updatedAt": 1796407262425
+    },
+    {
+      "id": "pc_525d5c55ed3d4de79bca399fc8e407c6",
+      "folderId": "folder_weekly_featured_flower",
+      "name": "Wat Arun Ratchawararamahawihan",
+      "lat": 13.743431,
+      "lng": 100.488984,
+      "source": "OFFICIAL",
+      "officialId": "pc_525d5c55ed3d4de79bca399fc8e407c6",
+      "updatedAt": 1796407262425
     },
     {
       "id": "pc_93988d60f56d4ab382f9739913fbc5e6",
       "folderId": "folder_weekly_featured_flower",
-      "name": "齊勒河谷雪夜樂園",
+      "name": "Freizeitpark",
       "lat": 47.231321,
       "lng": 11.878589,
       "source": "OFFICIAL",
       "officialId": "pc_93988d60f56d4ab382f9739913fbc5e6",
-      "updatedAt": 1796262485760
+      "updatedAt": 1796407262425
     },
     {
       "id": "pc_b1dcdb8a6e0f47c8814e946592ce7a13",
       "folderId": "folder_weekly_featured_flower",
-      "name": "東京增上寺雪夜安國殿",
+      "name": "增上寺 安国殿",
       "lat": 35.65783,
       "lng": 139.74852,
       "source": "OFFICIAL",
       "officialId": "pc_b1dcdb8a6e0f47c8814e946592ce7a13",
-      "updatedAt": 1796262485760
-    },
-    {
-      "id": "pc_c67cdd346b1c43ec9d724d2650daca3f",
-      "folderId": "folder_weekly_featured_flower",
-      "name": "卡加利雪池涼亭夕照",
-      "lat": 51.137699,
-      "lng": -114.222563,
-      "source": "OFFICIAL",
-      "officialId": "pc_c67cdd346b1c43ec9d724d2650daca3f",
-      "updatedAt": 1796262485760
-    },
-    {
-      "id": "pc_914219e95c204e85ba5e3417d34ad2fb",
-      "folderId": "folder_weekly_featured_flower",
-      "name": "十和田神社雪杉參道",
-      "lat": 40.433049,
-      "lng": 140.892454,
-      "source": "OFFICIAL",
-      "officialId": "pc_914219e95c204e85ba5e3417d34ad2fb",
-      "updatedAt": 1796262485760
-    },
-    {
-      "id": "pc_df9b4b3b46d3448daf1a56c180aff8c6",
-      "folderId": "folder_weekly_featured_flower",
-      "name": "班夫國家公園冰河雪溪",
-      "lat": 51.170166,
-      "lng": -115.56491,
-      "source": "OFFICIAL",
-      "officialId": "pc_df9b4b3b46d3448daf1a56c180aff8c6",
-      "updatedAt": 1796262485760
-    },
-    {
-      "id": "pc_b3f36aabc8504ce18b981ec6bf819248",
-      "folderId": "folder_weekly_featured_flower",
-      "name": "少女峰小夏戴克雪山車站",
-      "lat": 46.585014,
-      "lng": 7.960664,
-      "source": "OFFICIAL",
-      "officialId": "pc_b3f36aabc8504ce18b981ec6bf819248",
-      "updatedAt": 1796262485760
+      "updatedAt": 1796407262425
     }
   ]
 }
