@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "OFFICIAL",
-  "updatedAt": 1797321376500,
+  "updatedAt": 1797616893229,
   "folders": [
     {
       "id": "folder_gold_pots",
@@ -226,23 +226,23 @@
     },
     {
       "id": "folder_weekly_featured",
-      "name": "0.[每周精選] 主題:夕陽/日落",
+      "name": "0.[每周精選] 主題:星空/銀河",
       "source": "OFFICIAL",
-      "updatedAt": 1797321376500
+      "updatedAt": 1797616893229
     },
     {
       "id": "folder_weekly_featured_mushroom",
-      "name": "[菇] 主題: 夕陽/日落",
+      "name": "[菇] 主題: 星空/銀河",
       "parentId": "folder_weekly_featured",
       "source": "OFFICIAL",
-      "updatedAt": 1797321376500
+      "updatedAt": 1797616893229
     },
     {
       "id": "folder_weekly_featured_flower",
-      "name": "[花] 主題: 夕陽/日落",
+      "name": "[花] 主題: 星空/銀河",
       "parentId": "folder_weekly_featured",
       "source": "OFFICIAL",
-      "updatedAt": 1797321376500
+      "updatedAt": 1797616893229
     }
   ],
   "bookmarks": [
@@ -1787,204 +1787,204 @@
       "updatedAt": 1794660962395
     },
     {
-      "id": "pc_a773d28f95b945569c444c714c810d3f",
+      "id": "pc_87fc72d603a646cf9598328137871817",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "馬紹爾古洞海蝕夕陽",
-      "lat": 11.352339,
-      "lng": 162.343078,
+      "name": "三日月山展望台",
+      "lat": 27.097959,
+      "lng": 142.188321,
       "source": "OFFICIAL",
-      "officialId": "pc_a773d28f95b945569c444c714c810d3f",
-      "updatedAt": 1797321376500
+      "officialId": "pc_87fc72d603a646cf9598328137871817",
+      "updatedAt": 1797616893229
     },
     {
-      "id": "pc_98867dcb06c249199be63e8b77e2c998",
+      "id": "pc_ef8eba119ea440cab11fc49379243295",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "墨西哥向日葵花田落日",
-      "lat": 22.815397,
-      "lng": -98.490167,
+      "name": "風車",
+      "lat": 52.750845,
+      "lng": 11.313876,
       "source": "OFFICIAL",
-      "officialId": "pc_98867dcb06c249199be63e8b77e2c998",
-      "updatedAt": 1797321376500
-    },
-    {
-      "id": "pc_0aed3353eea246de98096988dd5f87a2",
-      "folderId": "folder_weekly_featured_mushroom",
-      "name": "佩尼亞湖畔觀景台夕陽",
-      "lat": 42.625669,
-      "lng": -6.522066,
-      "source": "OFFICIAL",
-      "officialId": "pc_0aed3353eea246de98096988dd5f87a2",
-      "updatedAt": 1797321376500
-    },
-    {
-      "id": "cmm7xrix000arok01pvrshieu",
-      "folderId": "folder_weekly_featured_mushroom",
-      "name": "摩澤爾河谷王子頭展望塔",
-      "lat": 50.047065,
-      "lng": 7.129202,
-      "source": "OFFICIAL",
-      "officialId": "cmm7xrix000arok01pvrshieu",
-      "updatedAt": 1797321376500
+      "officialId": "pc_ef8eba119ea440cab11fc49379243295",
+      "updatedAt": 1797616893229
     },
     {
       "id": "pc_45e9533f7f6a4cd6839fd377211811b8",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "竹島東之御神燈夕照",
+      "name": "竹島 東の御神燈(蒲郡市竹島町)",
       "lat": 34.811263,
       "lng": 137.232361,
       "source": "OFFICIAL",
       "officialId": "pc_45e9533f7f6a4cd6839fd377211811b8",
-      "updatedAt": 1797321376500
+      "updatedAt": 1797616893229
     },
     {
-      "id": "pc_9b110edbe2f14d339921c6b60981a7e1",
+      "id": "pc_02b2ba6102cf4105974b953ed5f63521",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "卡洛福泰岬角燈塔落日",
-      "lat": 39.147453,
-      "lng": 8.22363,
+      "name": "莫斯科納要塞",
+      "lat": 42.814138,
+      "lng": 11.152101,
       "source": "OFFICIAL",
-      "officialId": "pc_9b110edbe2f14d339921c6b60981a7e1",
-      "updatedAt": 1797321376500
+      "officialId": "pc_02b2ba6102cf4105974b953ed5f63521",
+      "updatedAt": 1797616893229
     },
     {
-      "id": "pc_e99f70cdc9174b66a9cfdf83cac88c7a",
+      "id": "pc_b6e17fd1b56147c88196546fd61be434",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "濱名湖弁天島赤鳥居",
-      "lat": 34.686744,
-      "lng": 137.600978,
+      "name": "格蘭大道保·克拉利斯噴泉",
+      "lat": 41.390524,
+      "lng": 2.170194,
       "source": "OFFICIAL",
-      "officialId": "pc_e99f70cdc9174b66a9cfdf83cac88c7a",
-      "updatedAt": 1797321376500
+      "officialId": "pc_b6e17fd1b56147c88196546fd61be434",
+      "updatedAt": 1797616893229
     },
     {
-      "id": "cmm7gvs2u002qoj01dvwgfy03",
+      "id": "pc_e4ef7f4541c04397964c1d5e7e9f69d4",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "佐渡島櫻亭山海夕照",
-      "lat": 37.996643,
-      "lng": 138.369633,
+      "name": "第二次世界大戰碉堡",
+      "lat": 70.074567,
+      "lng": 29.802155,
       "source": "OFFICIAL",
-      "officialId": "cmm7gvs2u002qoj01dvwgfy03",
-      "updatedAt": 1797321376500
+      "officialId": "pc_e4ef7f4541c04397964c1d5e7e9f69d4",
+      "updatedAt": 1797616893229
     },
     {
-      "id": "pc_eda98db0444743d7b88b2c1e5595bbdf",
+      "id": "pc_28b7445cd7414eeb8eea6ab159e50cf6",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "麻六甲海峽落日棧橋",
-      "lat": 2.159539,
-      "lng": 102.316435,
+      "name": "滿月",
+      "lat": 37.5746,
+      "lng": 126.744606,
       "source": "OFFICIAL",
-      "officialId": "pc_eda98db0444743d7b88b2c1e5595bbdf",
-      "updatedAt": 1797321376500
+      "officialId": "pc_28b7445cd7414eeb8eea6ab159e50cf6",
+      "updatedAt": 1797616893229
     },
     {
-      "id": "pc_9c58321ff4374d799d27afe037c4806f",
+      "id": "pc_6829de5583374bd19ef58157db82301d",
       "folderId": "folder_weekly_featured_mushroom",
-      "name": "卡加利聖殿粉紫暮色",
-      "lat": 51.140851,
-      "lng": -114.233962,
+      "name": "聖湯瑪斯教堂",
+      "lat": 50.967589,
+      "lng": 11.027465,
       "source": "OFFICIAL",
-      "officialId": "pc_9c58321ff4374d799d27afe037c4806f",
-      "updatedAt": 1797321376500
+      "officialId": "pc_6829de5583374bd19ef58157db82301d",
+      "updatedAt": 1797616893229
     },
     {
-      "id": "pc_edb5bd7548594e88be0c8382ea89250d",
-      "folderId": "folder_weekly_featured_flower",
-      "name": "吉薩孟卡拉金字塔落日",
-      "lat": 29.972548,
-      "lng": 31.128366,
+      "id": "pc_f0a2a6f70e8c4b16a851fab49422cc65",
+      "folderId": "folder_weekly_featured_mushroom",
+      "name": "萊尼亞諾祭司小教堂",
+      "lat": 45.586319,
+      "lng": 8.918056,
       "source": "OFFICIAL",
-      "officialId": "pc_edb5bd7548594e88be0c8382ea89250d",
-      "updatedAt": 1797321376500
+      "officialId": "pc_f0a2a6f70e8c4b16a851fab49422cc65",
+      "updatedAt": 1797616893229
     },
     {
-      "id": "pc_d9c44b1b24f34400b4945e438c320ca9",
-      "folderId": "folder_weekly_featured_flower",
-      "name": "卡帕多奇亞玫瑰谷夕陽",
-      "lat": 38.656099,
-      "lng": 34.840963,
+      "id": "pc_ed5508c936ed4958b1cb69c39eeaa005",
+      "folderId": "folder_weekly_featured_mushroom",
+      "name": "穆赫利辛清真寺",
+      "lat": -7.999687,
+      "lng": 110.304857,
       "source": "OFFICIAL",
-      "officialId": "pc_d9c44b1b24f34400b4945e438c320ca9",
-      "updatedAt": 1797321376500
+      "officialId": "pc_ed5508c936ed4958b1cb69c39eeaa005",
+      "updatedAt": 1797616893229
     },
     {
-      "id": "pc_2585a96b921543ccbeed4db19013a821",
+      "id": "pc_3a16cc07ebb646c0b8c199da1a21fa16",
       "folderId": "folder_weekly_featured_flower",
-      "name": "富山向日葵田任意門",
-      "lat": 36.651944,
-      "lng": 137.131784,
+      "name": "善牧教堂",
+      "lat": -44.003393,
+      "lng": 170.482453,
       "source": "OFFICIAL",
-      "officialId": "pc_2585a96b921543ccbeed4db19013a821",
-      "updatedAt": 1797321376500
+      "officialId": "pc_3a16cc07ebb646c0b8c199da1a21fa16",
+      "updatedAt": 1797616893229
     },
     {
-      "id": "pc_aa2ff220a8b643c090b9066d0cec949a",
+      "id": "pc_bce81e65824f4d44b1a4b0de031a99e0",
       "folderId": "folder_weekly_featured_flower",
-      "name": "熊本長部田海床路夕陽",
-      "lat": 32.704029,
-      "lng": 130.581201,
+      "name": "昴星望遠鏡",
+      "lat": 19.825509,
+      "lng": -155.475675,
       "source": "OFFICIAL",
-      "officialId": "pc_aa2ff220a8b643c090b9066d0cec949a",
-      "updatedAt": 1797321376500
+      "officialId": "pc_bce81e65824f4d44b1a4b0de031a99e0",
+      "updatedAt": 1797616893229
     },
     {
-      "id": "pc_a3441e288f754845aa19526315f541a3",
+      "id": "pc_2c8f142a5db642df94b7f2365cdf21bc",
       "folderId": "folder_weekly_featured_flower",
-      "name": "卑爾根峽灣海濱日落",
-      "lat": 60.393523,
-      "lng": 5.280129,
+      "name": "宇宙",
+      "lat": -34.524113,
+      "lng": -58.747654,
       "source": "OFFICIAL",
-      "officialId": "pc_a3441e288f754845aa19526315f541a3",
-      "updatedAt": 1797321376500
+      "officialId": "pc_2c8f142a5db642df94b7f2365cdf21bc",
+      "updatedAt": 1797616893229
     },
     {
-      "id": "pc_d42e02dede1b40a8afafd5d6718131dd",
+      "id": "pc_b882fe099f8e4f10ad3ba45d1f706b48",
       "folderId": "folder_weekly_featured_flower",
-      "name": "淡路島幸福之鐘夕照",
-      "lat": 34.512774,
-      "lng": 134.869284,
+      "name": "星空庭院圖書館",
+      "lat": 37.509819,
+      "lng": 127.060209,
       "source": "OFFICIAL",
-      "officialId": "pc_d42e02dede1b40a8afafd5d6718131dd",
-      "updatedAt": 1797321376500
+      "officialId": "pc_b882fe099f8e4f10ad3ba45d1f706b48",
+      "updatedAt": 1797616893229
     },
     {
-      "id": "pc_39f69b897791417eb2fa36eed5bb92b6",
+      "id": "pc_800a6cc6faa645f1b8e0a3ad06c16bf6",
       "folderId": "folder_weekly_featured_flower",
-      "name": "馬爾地夫海濱暮色餐廳",
-      "lat": 4.095251,
-      "lng": 73.401327,
+      "name": "極光峽谷",
+      "lat": 33.261528,
+      "lng": -111.635262,
       "source": "OFFICIAL",
-      "officialId": "pc_39f69b897791417eb2fa36eed5bb92b6",
-      "updatedAt": 1797321376500
+      "officialId": "pc_800a6cc6faa645f1b8e0a3ad06c16bf6",
+      "updatedAt": 1797616893229
     },
     {
-      "id": "pc_eb674f1da7534665aa60a79e96dc7f97",
+      "id": "pc_5f74f41366db4358a6f26d61c623130d",
       "folderId": "folder_weekly_featured_flower",
-      "name": "沖繩豐見城椰子樹大道",
-      "lat": 26.1528,
-      "lng": 127.65082,
+      "name": "茶月",
+      "lat": 21.381404,
+      "lng": -158.017013,
       "source": "OFFICIAL",
-      "officialId": "pc_eb674f1da7534665aa60a79e96dc7f97",
-      "updatedAt": 1797321376500
+      "officialId": "pc_5f74f41366db4358a6f26d61c623130d",
+      "updatedAt": 1797616893229
     },
     {
-      "id": "pc_d5973a69a6f94321a7282a5c96b2ef58",
+      "id": "pc_b8e25492983741c0914ddb3a8f0df2b4",
       "folderId": "folder_weekly_featured_flower",
-      "name": "澎湖白沙中屯風車夕陽",
-      "lat": 23.619637,
-      "lng": 119.6113175,
+      "name": "蒲公英",
+      "lat": 37.560173,
+      "lng": 126.829689,
       "source": "OFFICIAL",
-      "officialId": "pc_d5973a69a6f94321a7282a5c96b2ef58",
-      "updatedAt": 1797321376500
+      "officialId": "pc_b8e25492983741c0914ddb3a8f0df2b4",
+      "updatedAt": 1797616893229
     },
     {
-      "id": "pc_7e169b29d2f74f7ea073cc6a2d81edab",
+      "id": "pc_3ce826f73cd345fc983e148a976f9d3a",
       "folderId": "folder_weekly_featured_flower",
-      "name": "奧斯陸歌劇院水岸日落",
-      "lat": 59.907834,
-      "lng": 10.751708,
+      "name": "延禧路藍翼壁畫",
+      "lat": 37.56038,
+      "lng": 126.925524,
       "source": "OFFICIAL",
-      "officialId": "pc_7e169b29d2f74f7ea073cc6a2d81edab",
-      "updatedAt": 1797321376500
+      "officialId": "pc_3ce826f73cd345fc983e148a976f9d3a",
+      "updatedAt": 1797616893229
+    },
+    {
+      "id": "pc_dd65359ce30b4df4ae800b46626aa869",
+      "folderId": "folder_weekly_featured_flower",
+      "name": "新月",
+      "lat": 35.233041,
+      "lng": 128.680949,
+      "source": "OFFICIAL",
+      "officialId": "pc_dd65359ce30b4df4ae800b46626aa869",
+      "updatedAt": 1797616893229
+    },
+    {
+      "id": "pc_3bbb7d6fe1fb411bb156e7f5a62a02c1",
+      "folderId": "folder_weekly_featured_flower",
+      "name": "榮譽與祖地",
+      "lat": 64.480595,
+      "lng": -22.228593,
+      "source": "OFFICIAL",
+      "officialId": "pc_3bbb7d6fe1fb411bb156e7f5a62a02c1",
+      "updatedAt": 1797616893229
     }
   ]
 }
